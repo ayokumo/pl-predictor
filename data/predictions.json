@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T21:24:35.730831+00:00",
-  "mode": "daily",
+  "generated_at": "2026-12-08T19:15:25.923078+00:00",
+  "mode": "lineup",
   "predictions": [
     {
       "match_id": 560686,
@@ -25,7 +25,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-07T21:24:35.730665+00:00"
+        "generated_at": "2026-12-08T19:15:25.922805+00:00"
       }
     },
     {
@@ -51,7 +51,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-07T21:24:35.730687+00:00"
+        "generated_at": "2026-12-08T19:15:25.922839+00:00"
       }
     },
     {
@@ -77,7 +77,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-07T21:24:35.730701+00:00"
+        "generated_at": "2026-12-08T19:15:25.922866+00:00"
       }
     },
     {
@@ -103,7 +103,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-07T21:24:35.730719+00:00"
+        "generated_at": "2026-12-08T19:15:25.922895+00:00"
       }
     },
     {
@@ -129,7 +129,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-07T21:24:35.730733+00:00"
+        "generated_at": "2026-12-08T19:15:25.922919+00:00"
       }
     },
     {
@@ -155,7 +155,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-07T21:24:35.730746+00:00"
+        "generated_at": "2026-12-08T19:15:25.922942+00:00"
       }
     },
     {
@@ -181,7 +181,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-07T21:24:35.730758+00:00"
+        "generated_at": "2026-12-08T19:15:25.922963+00:00"
       }
     },
     {
@@ -207,7 +207,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-07T21:24:35.730777+00:00"
+        "generated_at": "2026-12-08T19:15:25.922991+00:00"
       }
     },
     {
@@ -233,7 +233,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-07T21:24:35.730792+00:00"
+        "generated_at": "2026-12-08T19:15:25.923013+00:00"
       }
     },
     {
@@ -259,7 +259,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-07T21:24:35.730805+00:00"
+        "generated_at": "2026-12-08T19:15:25.923034+00:00"
       }
     }
   ]
