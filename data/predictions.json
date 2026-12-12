@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T06:54:53.759905+00:00",
-  "mode": "hourly",
+  "generated_at": "2026-12-12T07:03:05.915214+00:00",
+  "mode": "daily",
   "predictions": [
     {
       "match_id": 560686,
@@ -25,7 +25,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T06:54:53.759730+00:00"
+        "generated_at": "2026-12-12T07:03:05.914569+00:00"
       }
     },
     {
@@ -36,22 +36,22 @@
       "away_team": "Leeds United FC",
       "lineups_posted": false,
       "prediction": {
-        "home_win_prob": 0.421,
+        "home_win_prob": 0.385,
         "draw_prob": 0.2,
-        "away_win_prob": 0.379,
-        "confidence": 0.047,
-        "raw_score": 0.047,
+        "away_win_prob": 0.415,
+        "confidence": 0.033,
+        "raw_score": -0.033,
         "factors": {
-          "home_form": 0.581,
+          "home_form": 0.367,
           "away_form": 0.757,
-          "home_goal_diff_trend": 0.667,
+          "home_goal_diff_trend": 0.5,
           "away_goal_diff_trend": 0.7,
           "home_injury_penalty": 0.0,
           "away_injury_penalty": 0.0,
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T06:54:53.759754+00:00"
+        "generated_at": "2026-12-12T07:03:05.914601+00:00"
       }
     },
     {
@@ -77,7 +77,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T06:54:53.759770+00:00"
+        "generated_at": "2026-12-12T07:03:05.914620+00:00"
       }
     },
     {
@@ -88,22 +88,22 @@
       "away_team": "Chelsea FC",
       "lineups_posted": false,
       "prediction": {
-        "home_win_prob": 0.446,
+        "home_win_prob": 0.429,
         "draw_prob": 0.2,
-        "away_win_prob": 0.354,
-        "confidence": 0.103,
-        "raw_score": 0.103,
+        "away_win_prob": 0.371,
+        "confidence": 0.064,
+        "raw_score": 0.064,
         "factors": {
-          "home_form": 0.495,
+          "home_form": 0.371,
           "away_form": 0.529,
-          "home_goal_diff_trend": 0.567,
+          "home_goal_diff_trend": 0.533,
           "away_goal_diff_trend": 0.467,
           "home_injury_penalty": 0.0,
           "away_injury_penalty": 0.0,
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T06:54:53.759790+00:00"
+        "generated_at": "2026-12-12T07:03:05.914645+00:00"
       }
     },
     {
@@ -129,7 +129,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T06:54:53.759806+00:00"
+        "generated_at": "2026-12-12T07:03:05.914665+00:00"
       }
     },
     {
@@ -155,7 +155,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T06:54:53.759820+00:00"
+        "generated_at": "2026-12-12T07:03:05.914682+00:00"
       }
     },
     {
@@ -166,22 +166,22 @@
       "away_team": "AFC Bournemouth",
       "lineups_posted": false,
       "prediction": {
-        "home_win_prob": 0.414,
+        "home_win_prob": 0.398,
         "draw_prob": 0.2,
-        "away_win_prob": 0.386,
-        "confidence": 0.031,
-        "raw_score": 0.031,
+        "away_win_prob": 0.402,
+        "confidence": 0.004,
+        "raw_score": -0.004,
         "factors": {
-          "home_form": 0.333,
+          "home_form": 0.238,
           "away_form": 0.552,
-          "home_goal_diff_trend": 0.5,
+          "home_goal_diff_trend": 0.433,
           "away_goal_diff_trend": 0.567,
           "home_injury_penalty": 0.0,
           "away_injury_penalty": 0.0,
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T06:54:53.759833+00:00"
+        "generated_at": "2026-12-12T07:03:05.914701+00:00"
       }
     },
     {
@@ -192,14 +192,14 @@
       "away_team": "Aston Villa FC",
       "lineups_posted": false,
       "prediction": {
-        "home_win_prob": 0.432,
+        "home_win_prob": 0.434,
         "draw_prob": 0.2,
-        "away_win_prob": 0.368,
-        "confidence": 0.072,
-        "raw_score": 0.072,
+        "away_win_prob": 0.366,
+        "confidence": 0.076,
+        "raw_score": 0.076,
         "factors": {
           "home_form": 0.4,
-          "away_form": 0.443,
+          "away_form": 0.429,
           "home_goal_diff_trend": 0.367,
           "away_goal_diff_trend": 0.5,
           "home_injury_penalty": 0.0,
@@ -207,7 +207,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T06:54:53.759854+00:00"
+        "generated_at": "2026-12-12T07:03:05.914727+00:00"
       }
     },
     {
@@ -218,22 +218,22 @@
       "away_team": "Manchester United FC",
       "lineups_posted": false,
       "prediction": {
-        "home_win_prob": 0.418,
+        "home_win_prob": 0.406,
         "draw_prob": 0.2,
-        "away_win_prob": 0.382,
-        "confidence": 0.04,
-        "raw_score": 0.04,
+        "away_win_prob": 0.394,
+        "confidence": 0.013,
+        "raw_score": 0.013,
         "factors": {
           "home_form": 0.095,
-          "away_form": 0.338,
+          "away_form": 0.376,
           "home_goal_diff_trend": 0.333,
-          "away_goal_diff_trend": 0.267,
+          "away_goal_diff_trend": 0.4,
           "home_injury_penalty": 0.0,
           "away_injury_penalty": 0.0,
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T06:54:53.759869+00:00"
+        "generated_at": "2026-12-12T07:03:05.914746+00:00"
       }
     },
     {
@@ -259,7 +259,267 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T06:54:53.759883+00:00"
+        "generated_at": "2026-12-12T07:03:05.914789+00:00"
+      }
+    },
+    {
+      "match_id": 560695,
+      "utc_kickoff": "2026-12-19T12:30:00Z",
+      "matchday": 16,
+      "home_team": "Brentford FC",
+      "away_team": "Newcastle United FC",
+      "lineups_posted": false,
+      "prediction": {
+        "home_win_prob": 0.454,
+        "draw_prob": 0.2,
+        "away_win_prob": 0.346,
+        "confidence": 0.12,
+        "raw_score": 0.12,
+        "factors": {
+          "home_form": 0.533,
+          "away_form": 0.533,
+          "home_goal_diff_trend": 0.7,
+          "away_goal_diff_trend": 0.533,
+          "home_injury_penalty": 0.0,
+          "away_injury_penalty": 0.0,
+          "playstyle_edge": 0.0,
+          "manager_edge": 0.0
+        },
+        "generated_at": "2026-12-12T07:03:05.914805+00:00"
+      }
+    },
+    {
+      "match_id": 560692,
+      "utc_kickoff": "2026-12-19T15:00:00Z",
+      "matchday": 16,
+      "home_team": "Leeds United FC",
+      "away_team": "Fulham FC",
+      "lineups_posted": false,
+      "prediction": {
+        "home_win_prob": 0.519,
+        "draw_prob": 0.2,
+        "away_win_prob": 0.281,
+        "confidence": 0.265,
+        "raw_score": 0.265,
+        "factors": {
+          "home_form": 0.757,
+          "away_form": 0.267,
+          "home_goal_diff_trend": 0.7,
+          "away_goal_diff_trend": 0.467,
+          "home_injury_penalty": 0.0,
+          "away_injury_penalty": 0.0,
+          "playstyle_edge": 0.0,
+          "manager_edge": 0.0
+        },
+        "generated_at": "2026-12-12T07:03:05.914821+00:00"
+      }
+    },
+    {
+      "match_id": 560696,
+      "utc_kickoff": "2026-12-19T15:00:00Z",
+      "matchday": 16,
+      "home_team": "Manchester City FC",
+      "away_team": "Hull City AFC",
+      "lineups_posted": false,
+      "prediction": {
+        "home_win_prob": 0.395,
+        "draw_prob": 0.2,
+        "away_win_prob": 0.405,
+        "confidence": 0.011,
+        "raw_score": -0.011,
+        "factors": {
+          "home_form": 0.371,
+          "away_form": 0.724,
+          "home_goal_diff_trend": 0.533,
+          "away_goal_diff_trend": 0.633,
+          "home_injury_penalty": 0.0,
+          "away_injury_penalty": 0.0,
+          "playstyle_edge": 0.0,
+          "manager_edge": 0.0
+        },
+        "generated_at": "2026-12-12T07:03:05.914837+00:00"
+      }
+    },
+    {
+      "match_id": 560698,
+      "utc_kickoff": "2026-12-19T15:00:00Z",
+      "matchday": 16,
+      "home_team": "AFC Bournemouth",
+      "away_team": "Coventry City FC",
+      "lineups_posted": false,
+      "prediction": {
+        "home_win_prob": 0.475,
+        "draw_prob": 0.2,
+        "away_win_prob": 0.325,
+        "confidence": 0.167,
+        "raw_score": 0.167,
+        "factors": {
+          "home_form": 0.552,
+          "away_form": 0.4,
+          "home_goal_diff_trend": 0.567,
+          "away_goal_diff_trend": 0.367,
+          "home_injury_penalty": 0.0,
+          "away_injury_penalty": 0.0,
+          "playstyle_edge": 0.0,
+          "manager_edge": 0.0
+        },
+        "generated_at": "2026-12-12T07:03:05.914852+00:00"
+      }
+    },
+    {
+      "match_id": 560700,
+      "utc_kickoff": "2026-12-19T17:30:00Z",
+      "matchday": 16,
+      "home_team": "Liverpool FC",
+      "away_team": "Tottenham Hotspur FC",
+      "lineups_posted": false,
+      "prediction": {
+        "home_win_prob": 0.419,
+        "draw_prob": 0.2,
+        "away_win_prob": 0.381,
+        "confidence": 0.041,
+        "raw_score": 0.041,
+        "factors": {
+          "home_form": 0.367,
+          "away_form": 0.533,
+          "home_goal_diff_trend": 0.5,
+          "away_goal_diff_trend": 0.6,
+          "home_injury_penalty": 0.0,
+          "away_injury_penalty": 0.0,
+          "playstyle_edge": 0.0,
+          "manager_edge": 0.0
+        },
+        "generated_at": "2026-12-12T07:03:05.914868+00:00"
+      }
+    },
+    {
+      "match_id": 560693,
+      "utc_kickoff": "2026-12-20T14:00:00Z",
+      "matchday": 16,
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "Ipswich Town FC",
+      "lineups_posted": false,
+      "prediction": {
+        "home_win_prob": 0.482,
+        "draw_prob": 0.2,
+        "away_win_prob": 0.318,
+        "confidence": 0.183,
+        "raw_score": 0.183,
+        "factors": {
+          "home_form": 0.29,
+          "away_form": 0.067,
+          "home_goal_diff_trend": 0.467,
+          "away_goal_diff_trend": 0.3,
+          "home_injury_penalty": 0.0,
+          "away_injury_penalty": 0.0,
+          "playstyle_edge": 0.0,
+          "manager_edge": 0.0
+        },
+        "generated_at": "2026-12-12T07:03:05.914883+00:00"
+      }
+    },
+    {
+      "match_id": 560694,
+      "utc_kickoff": "2026-12-20T14:00:00Z",
+      "matchday": 16,
+      "home_team": "Nottingham Forest FC",
+      "away_team": "Everton FC",
+      "lineups_posted": false,
+      "prediction": {
+        "home_win_prob": 0.479,
+        "draw_prob": 0.2,
+        "away_win_prob": 0.321,
+        "confidence": 0.176,
+        "raw_score": 0.176,
+        "factors": {
+          "home_form": 0.49,
+          "away_form": 0.276,
+          "home_goal_diff_trend": 0.533,
+          "away_goal_diff_trend": 0.4,
+          "home_injury_penalty": 0.0,
+          "away_injury_penalty": 0.0,
+          "playstyle_edge": 0.0,
+          "manager_edge": 0.0
+        },
+        "generated_at": "2026-12-12T07:03:05.914898+00:00"
+      }
+    },
+    {
+      "match_id": 560697,
+      "utc_kickoff": "2026-12-20T14:00:00Z",
+      "matchday": 16,
+      "home_team": "Sunderland AFC",
+      "away_team": "Crystal Palace FC",
+      "lineups_posted": false,
+      "prediction": {
+        "home_win_prob": 0.497,
+        "draw_prob": 0.2,
+        "away_win_prob": 0.303,
+        "confidence": 0.216,
+        "raw_score": 0.216,
+        "factors": {
+          "home_form": 0.452,
+          "away_form": 0.095,
+          "home_goal_diff_trend": 0.467,
+          "away_goal_diff_trend": 0.333,
+          "home_injury_penalty": 0.0,
+          "away_injury_penalty": 0.0,
+          "playstyle_edge": 0.0,
+          "manager_edge": 0.0
+        },
+        "generated_at": "2026-12-12T07:03:05.914913+00:00"
+      }
+    },
+    {
+      "match_id": 560699,
+      "utc_kickoff": "2026-12-20T16:30:00Z",
+      "matchday": 16,
+      "home_team": "Arsenal FC",
+      "away_team": "Manchester United FC",
+      "lineups_posted": false,
+      "prediction": {
+        "home_win_prob": 0.429,
+        "draw_prob": 0.2,
+        "away_win_prob": 0.371,
+        "confidence": 0.065,
+        "raw_score": 0.065,
+        "factors": {
+          "home_form": 0.238,
+          "away_form": 0.376,
+          "home_goal_diff_trend": 0.433,
+          "away_goal_diff_trend": 0.4,
+          "home_injury_penalty": 0.0,
+          "away_injury_penalty": 0.0,
+          "playstyle_edge": 0.0,
+          "manager_edge": 0.0
+        },
+        "generated_at": "2026-12-12T07:03:05.914928+00:00"
+      }
+    },
+    {
+      "match_id": 560701,
+      "utc_kickoff": "2026-12-21T20:00:00Z",
+      "matchday": 16,
+      "home_team": "Chelsea FC",
+      "away_team": "Aston Villa FC",
+      "lineups_posted": false,
+      "prediction": {
+        "home_win_prob": 0.456,
+        "draw_prob": 0.2,
+        "away_win_prob": 0.344,
+        "confidence": 0.124,
+        "raw_score": 0.124,
+        "factors": {
+          "home_form": 0.529,
+          "away_form": 0.429,
+          "home_goal_diff_trend": 0.467,
+          "away_goal_diff_trend": 0.5,
+          "home_injury_penalty": 0.0,
+          "away_injury_penalty": 0.0,
+          "playstyle_edge": 0.0,
+          "manager_edge": 0.0
+        },
+        "generated_at": "2026-12-12T07:03:05.914945+00:00"
       }
     }
   ]

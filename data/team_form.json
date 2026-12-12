@@ -113,15 +113,6 @@
   ],
   "Liverpool FC": [
     {
-      "date": "2026-11-08T14:00:00Z",
-      "opponent": "Crystal Palace FC",
-      "venue": "A",
-      "goals_for": 3,
-      "goals_against": 1,
-      "outcome": "W",
-      "competition": "Premier League"
-    },
-    {
       "date": "2026-11-22T16:30:00Z",
       "opponent": "Manchester United FC",
       "venue": "H",
@@ -165,6 +156,15 @@
       "goals_against": 3,
       "outcome": "L",
       "competition": "Premier League"
+    },
+    {
+      "date": "2026-12-09T20:00:00Z",
+      "opponent": "FC Porto",
+      "venue": "H",
+      "goals_for": 1,
+      "goals_against": 2,
+      "outcome": "L",
+      "competition": "UEFA Champions League"
     }
   ],
   "Leeds United FC": [
@@ -337,15 +337,6 @@
   ],
   "Manchester City FC": [
     {
-      "date": "2026-11-07T17:30:00Z",
-      "opponent": "Nottingham Forest FC",
-      "venue": "A",
-      "goals_for": 1,
-      "goals_against": 3,
-      "outcome": "L",
-      "competition": "Premier League"
-    },
-    {
       "date": "2026-11-21T12:30:00Z",
       "opponent": "Fulham FC",
       "venue": "H",
@@ -389,6 +380,15 @@
       "goals_against": 1,
       "outcome": "D",
       "competition": "Premier League"
+    },
+    {
+      "date": "2026-12-08T20:00:00Z",
+      "opponent": "FC Barcelona",
+      "venue": "A",
+      "goals_for": 1,
+      "goals_against": 2,
+      "outcome": "L",
+      "competition": "UEFA Champions League"
     }
   ],
   "Chelsea FC": [
@@ -673,15 +673,6 @@
   ],
   "Arsenal FC": [
     {
-      "date": "2026-11-07T15:00:00Z",
-      "opponent": "Hull City AFC",
-      "venue": "H",
-      "goals_for": 1,
-      "goals_against": 0,
-      "outcome": "W",
-      "competition": "Premier League"
-    },
-    {
       "date": "2026-11-21T17:30:00Z",
       "opponent": "Newcastle United FC",
       "venue": "A",
@@ -725,6 +716,15 @@
       "goals_against": 1,
       "outcome": "D",
       "competition": "Premier League"
+    },
+    {
+      "date": "2026-12-09T20:00:00Z",
+      "opponent": "Real Madrid CF",
+      "venue": "H",
+      "goals_for": 2,
+      "goals_against": 4,
+      "outcome": "L",
+      "competition": "UEFA Champions League"
     }
   ],
   "AFC Bournemouth": [
@@ -841,15 +841,6 @@
   ],
   "Aston Villa FC": [
     {
-      "date": "2026-11-08T16:30:00Z",
-      "opponent": "Manchester United FC",
-      "venue": "A",
-      "goals_for": 4,
-      "goals_against": 4,
-      "outcome": "D",
-      "competition": "Premier League"
-    },
-    {
       "date": "2026-11-21T15:00:00Z",
       "opponent": "Sunderland AFC",
       "venue": "H",
@@ -893,6 +884,15 @@
       "goals_against": 3,
       "outcome": "D",
       "competition": "Premier League"
+    },
+    {
+      "date": "2026-12-08T20:00:00Z",
+      "opponent": "Paris Saint-Germain FC",
+      "venue": "H",
+      "goals_for": 1,
+      "goals_against": 1,
+      "outcome": "D",
+      "competition": "UEFA Champions League"
     }
   ],
   "Crystal Palace FC": [
@@ -953,15 +953,6 @@
   ],
   "Manchester United FC": [
     {
-      "date": "2026-11-08T16:30:00Z",
-      "opponent": "Aston Villa FC",
-      "venue": "H",
-      "goals_for": 4,
-      "goals_against": 4,
-      "outcome": "D",
-      "competition": "Premier League"
-    },
-    {
       "date": "2026-11-22T16:30:00Z",
       "opponent": "Liverpool FC",
       "venue": "A",
@@ -1005,6 +996,15 @@
       "goals_against": 1,
       "outcome": "W",
       "competition": "Premier League"
+    },
+    {
+      "date": "2026-12-08T20:00:00Z",
+      "opponent": "RB Leipzig",
+      "venue": "H",
+      "goals_for": 1,
+      "goals_against": 1,
+      "outcome": "D",
+      "competition": "UEFA Champions League"
     }
   ],
   "Hull City AFC": [
