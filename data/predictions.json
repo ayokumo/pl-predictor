@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T07:03:05.915214+00:00",
-  "mode": "daily",
+  "generated_at": "2026-12-12T22:53:05.208848+00:00",
+  "mode": "hourly",
   "predictions": [
     {
       "match_id": 560686,
@@ -25,7 +25,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914569+00:00"
+        "generated_at": "2026-12-12T22:53:05.208402+00:00"
       }
     },
     {
@@ -51,7 +51,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914601+00:00"
+        "generated_at": "2026-12-12T22:53:05.208438+00:00"
       }
     },
     {
@@ -77,7 +77,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914620+00:00"
+        "generated_at": "2026-12-12T22:53:05.208463+00:00"
       }
     },
     {
@@ -103,7 +103,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914645+00:00"
+        "generated_at": "2026-12-12T22:53:05.208492+00:00"
       }
     },
     {
@@ -129,7 +129,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914665+00:00"
+        "generated_at": "2026-12-12T22:53:05.208517+00:00"
       }
     },
     {
@@ -155,7 +155,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914682+00:00"
+        "generated_at": "2026-12-12T22:53:05.208542+00:00"
       }
     },
     {
@@ -181,7 +181,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914701+00:00"
+        "generated_at": "2026-12-12T22:53:05.208563+00:00"
       }
     },
     {
@@ -207,7 +207,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914727+00:00"
+        "generated_at": "2026-12-12T22:53:05.208591+00:00"
       }
     },
     {
@@ -233,7 +233,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914746+00:00"
+        "generated_at": "2026-12-12T22:53:05.208613+00:00"
       }
     },
     {
@@ -259,7 +259,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914789+00:00"
+        "generated_at": "2026-12-12T22:53:05.208633+00:00"
       }
     },
     {
@@ -285,7 +285,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914805+00:00"
+        "generated_at": "2026-12-12T22:53:05.208652+00:00"
       }
     },
     {
@@ -311,7 +311,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914821+00:00"
+        "generated_at": "2026-12-12T22:53:05.208668+00:00"
       }
     },
     {
@@ -337,7 +337,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914837+00:00"
+        "generated_at": "2026-12-12T22:53:05.208685+00:00"
       }
     },
     {
@@ -363,7 +363,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914852+00:00"
+        "generated_at": "2026-12-12T22:53:05.208702+00:00"
       }
     },
     {
@@ -389,7 +389,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914868+00:00"
+        "generated_at": "2026-12-12T22:53:05.208718+00:00"
       }
     },
     {
@@ -415,7 +415,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914883+00:00"
+        "generated_at": "2026-12-12T22:53:05.208735+00:00"
       }
     },
     {
@@ -441,7 +441,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914898+00:00"
+        "generated_at": "2026-12-12T22:53:05.208752+00:00"
       }
     },
     {
@@ -467,7 +467,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914913+00:00"
+        "generated_at": "2026-12-12T22:53:05.208770+00:00"
       }
     },
     {
@@ -493,7 +493,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914928+00:00"
+        "generated_at": "2026-12-12T22:53:05.208788+00:00"
       }
     },
     {
@@ -519,7 +519,7 @@
           "playstyle_edge": 0.0,
           "manager_edge": 0.0
         },
-        "generated_at": "2026-12-12T07:03:05.914945+00:00"
+        "generated_at": "2026-12-12T22:53:05.208804+00:00"
       }
     }
   ]
