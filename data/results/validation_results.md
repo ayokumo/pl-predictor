@@ -1,4 +1,4 @@
-Validation run on 2026-12-07
+Validation run on 2026-12-15
 
 | Test season | Train matches | Test matches | Always home win | Weighted model | Logistic regression | Gradient boosting |
 |---|---|---|---|---|---|---|

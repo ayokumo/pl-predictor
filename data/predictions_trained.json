@@ -1,106 +1,106 @@
 {
-  "generated_at": "2026-12-07T21:24:54.553421+00:00",
+  "generated_at": "2026-12-15T04:28:56.456578+00:00",
   "model": "logistic regression on last 5 match form, trained on 2018/19 to 2025/26",
   "predictions": [
     {
-      "match_id": 560686,
-      "utc_kickoff": "2026-12-12T15:00:00Z",
-      "home_team": "Ipswich Town FC",
+      "match_id": 560695,
+      "utc_kickoff": "2026-12-19T12:30:00Z",
+      "home_team": "Brentford FC",
       "away_team": "Newcastle United FC",
-      "home_win_prob": 0.288,
-      "draw_prob": 0.23,
-      "away_win_prob": 0.482,
-      "pick": "A"
-    },
-    {
-      "match_id": 560690,
-      "utc_kickoff": "2026-12-12T15:00:00Z",
-      "home_team": "Liverpool FC",
-      "away_team": "Leeds United FC",
-      "home_win_prob": 0.448,
-      "draw_prob": 0.242,
-      "away_win_prob": 0.31,
+      "home_win_prob": 0.572,
+      "draw_prob": 0.214,
+      "away_win_prob": 0.214,
       "pick": "H"
     },
     {
-      "match_id": 560691,
-      "utc_kickoff": "2026-12-12T15:00:00Z",
-      "home_team": "Fulham FC",
-      "away_team": "Brentford FC",
-      "home_win_prob": 0.283,
-      "draw_prob": 0.208,
-      "away_win_prob": 0.508,
-      "pick": "A"
+      "match_id": 560692,
+      "utc_kickoff": "2026-12-19T15:00:00Z",
+      "home_team": "Leeds United FC",
+      "away_team": "Fulham FC",
+      "home_win_prob": 0.592,
+      "draw_prob": 0.216,
+      "away_win_prob": 0.193,
+      "pick": "H"
     },
     {
-      "match_id": 560689,
-      "utc_kickoff": "2026-12-12T17:30:00Z",
+      "match_id": 560696,
+      "utc_kickoff": "2026-12-19T15:00:00Z",
       "home_team": "Manchester City FC",
-      "away_team": "Chelsea FC",
-      "home_win_prob": 0.498,
-      "draw_prob": 0.223,
-      "away_win_prob": 0.279,
+      "away_team": "Hull City AFC",
+      "home_win_prob": 0.341,
+      "draw_prob": 0.236,
+      "away_win_prob": 0.423,
+      "pick": "A"
+    },
+    {
+      "match_id": 560698,
+      "utc_kickoff": "2026-12-19T15:00:00Z",
+      "home_team": "AFC Bournemouth",
+      "away_team": "Coventry City FC",
+      "home_win_prob": 0.567,
+      "draw_prob": 0.237,
+      "away_win_prob": 0.196,
       "pick": "H"
     },
     {
-      "match_id": 560682,
-      "utc_kickoff": "2026-12-13T14:00:00Z",
-      "home_team": "Sunderland AFC",
-      "away_team": "Nottingham Forest FC",
-      "home_win_prob": 0.394,
-      "draw_prob": 0.25,
-      "away_win_prob": 0.355,
-      "pick": "H"
-    },
-    {
-      "match_id": 560685,
-      "utc_kickoff": "2026-12-13T14:00:00Z",
-      "home_team": "Brighton & Hove Albion FC",
-      "away_team": "Everton FC",
-      "home_win_prob": 0.449,
-      "draw_prob": 0.228,
-      "away_win_prob": 0.323,
-      "pick": "H"
-    },
-    {
-      "match_id": 560688,
-      "utc_kickoff": "2026-12-13T14:00:00Z",
-      "home_team": "Arsenal FC",
-      "away_team": "AFC Bournemouth",
-      "home_win_prob": 0.401,
-      "draw_prob": 0.244,
-      "away_win_prob": 0.355,
-      "pick": "H"
-    },
-    {
-      "match_id": 560687,
-      "utc_kickoff": "2026-12-13T16:30:00Z",
-      "home_team": "Coventry City FC",
-      "away_team": "Aston Villa FC",
-      "home_win_prob": 0.374,
-      "draw_prob": 0.253,
-      "away_win_prob": 0.373,
-      "pick": "H"
-    },
-    {
-      "match_id": 560683,
-      "utc_kickoff": "2026-12-13T19:00:00Z",
-      "home_team": "Crystal Palace FC",
-      "away_team": "Manchester United FC",
-      "home_win_prob": 0.476,
-      "draw_prob": 0.223,
-      "away_win_prob": 0.301,
-      "pick": "H"
-    },
-    {
-      "match_id": 560684,
-      "utc_kickoff": "2026-12-14T20:00:00Z",
-      "home_team": "Hull City AFC",
+      "match_id": 560700,
+      "utc_kickoff": "2026-12-19T17:30:00Z",
+      "home_team": "Liverpool FC",
       "away_team": "Tottenham Hotspur FC",
-      "home_win_prob": 0.468,
+      "home_win_prob": 0.335,
       "draw_prob": 0.248,
-      "away_win_prob": 0.284,
+      "away_win_prob": 0.416,
+      "pick": "A"
+    },
+    {
+      "match_id": 560693,
+      "utc_kickoff": "2026-12-20T14:00:00Z",
+      "home_team": "Brighton & Hove Albion FC",
+      "away_team": "Ipswich Town FC",
+      "home_win_prob": 0.522,
+      "draw_prob": 0.229,
+      "away_win_prob": 0.249,
       "pick": "H"
+    },
+    {
+      "match_id": 560694,
+      "utc_kickoff": "2026-12-20T14:00:00Z",
+      "home_team": "Nottingham Forest FC",
+      "away_team": "Everton FC",
+      "home_win_prob": 0.524,
+      "draw_prob": 0.227,
+      "away_win_prob": 0.249,
+      "pick": "H"
+    },
+    {
+      "match_id": 560697,
+      "utc_kickoff": "2026-12-20T14:00:00Z",
+      "home_team": "Sunderland AFC",
+      "away_team": "Crystal Palace FC",
+      "home_win_prob": 0.418,
+      "draw_prob": 0.219,
+      "away_win_prob": 0.364,
+      "pick": "H"
+    },
+    {
+      "match_id": 560699,
+      "utc_kickoff": "2026-12-20T16:30:00Z",
+      "home_team": "Arsenal FC",
+      "away_team": "Manchester United FC",
+      "home_win_prob": 0.54,
+      "draw_prob": 0.219,
+      "away_win_prob": 0.241,
+      "pick": "H"
+    },
+    {
+      "match_id": 560701,
+      "utc_kickoff": "2026-12-21T20:00:00Z",
+      "home_team": "Chelsea FC",
+      "away_team": "Aston Villa FC",
+      "home_win_prob": 0.324,
+      "draw_prob": 0.217,
+      "away_win_prob": 0.459,
+      "pick": "A"
     }
   ],
   "skipped": []
